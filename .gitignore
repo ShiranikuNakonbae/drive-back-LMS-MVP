@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+.env.docker
+coverage
+dist
+build
+*.log
+.DS_Store
+prisma/dev.db
